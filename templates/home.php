@@ -1,7 +1,3 @@
-<?php 
-
-$pageTitle = 'Beranda'; 
-
 // Panggil bagian header
 include '_partials/header.php'; 
 
